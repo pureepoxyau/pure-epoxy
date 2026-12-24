@@ -1356,7 +1356,7 @@
 		'interior-white': 'images/sim-interior-white.jpg'
 	};
 
-	const updateSimulatorView = () => {
+	const updateSimulatorView = (prefillMessage = false) => {
 		const key = `${selectedCategory}-${selectedColor}`;
 		const hasImage = availableImages[key] !== undefined;
 		const categoryLabel = selectedCategory === 'garage' ? 'Garage' : selectedCategory === 'commercial' ? 'Commercial' : 'Living Room';
@@ -1385,7 +1385,7 @@
 			simOverlay.classList.add('is-active');
 		}
 
-		if (messageInput && (document.activeElement?.closest(".simulator-controls"))) {
+		if (messageInput && prefillMessage) {
 			messageInput.value = `Hi! I used the Virtual Showroom on your website. I'm highly interested in getting a custom quote for my project based on the design concept: "${categoryLabel} - ${selectedLabel}".`;
 		}
 	};
@@ -1395,7 +1395,7 @@
 			categoryTabs.forEach(t => t.classList.remove('active'));
 			tab.classList.add('active');
 			selectedCategory = tab.dataset.category;
-			updateSimulatorView();
+			updateSimulatorView(true);
 		});
 	});
 
@@ -1405,7 +1405,7 @@
 			opt.classList.add('active');
 			selectedColor = opt.dataset.color;
 			selectedLabel = opt.dataset.label;
-			updateSimulatorView();
+			updateSimulatorView(true);
 		});
 	});
 
