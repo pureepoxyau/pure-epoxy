@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 	<meta charset="utf-8">
 	<meta name="google-site-verification" content="4KYABKWI8ndsabInjPduPHaQ9NQvW6YNlEWyxcmY-TY" />
@@ -860,7 +860,7 @@
 		<div class="container hero-content">
 			<span class="hero-subtitle">PURE EPOXY</span>
 			<h1 id="hero-title">Built To Last.<br>Designed To Impress.</h1>
-			<p class="hero-description">Premium epoxy flooring for homes, garages and commercial spaces across Queensland.</p>
+			<p class="hero-description">Professional garage, residential and commercial epoxy flooring across Moreton Bay, Brisbane North and the Sunshine Coast. Family-operated in Queensland.</p>
 			<div class="hero-actions">
 				<a class="button" href="#orcamento">Get a free quote <span aria-hidden="true">&nbsp;↗</span></a>
 			</div>
@@ -872,6 +872,20 @@
 	<div class="trust-strip" aria-label="Service area and project types">
 		<div class="container"><span>Brisbane</span><i class="trust-dot"></i><span>Gold Coast</span><i class="trust-dot"></i><span>Sunshine Coast</span><i class="trust-dot"></i><span>Residential · Commercial · Garages</span></div>
 	</div>
+
+	<section class="container intro" aria-labelledby="garage-offer-title" style="padding-top:55px;padding-bottom:18px;gap:32px">
+		<div>
+			<span class="eyebrow">January 2027 garage special</span>
+			<h2 id="garage-offer-title">Double garage flooring<br>A$2,748.90 incl. GST</h2>
+			<p>Up to 6 × 6 m, sound concrete, selected Neutral Grey, Pipeline Grey or Dark Grey bases with Camo or Cookie &amp; Cream flake.</p>
+			<p style="font-size:14px;color:var(--muted)">Subject to availability and assessment. Larger areas, significant repairs and existing coating removal quoted separately.</p>
+			<a class="button" href="#orcamento">Get a free quote</a>
+		</div>
+		<div class="intro-copy">
+			<img src="images/featured-project.jpg" alt="Pure Epoxy residential garage flooring project" loading="lazy" style="width:100%;max-height:330px;object-fit:cover;border-radius:8px">
+			<p style="margin-top:16px"><a href="garage-epoxy-flooring.html" style="text-decoration:underline">Garage flooring service and installation details</a></p>
+		</div>
+	</section>
 
 	<section class="container intro" aria-labelledby="intro-title">
 		<div>
@@ -1042,12 +1056,20 @@
 		</div>
 	</section>
 
+	<section class="container process" id="flooring-guides" aria-labelledby="guides-title">
+		<div class="section-heading"><div><span class="eyebrow">Planning your project</span><h2 id="guides-title">Garage flooring guides</h2></div><p>Understand costs and concrete preparation before requesting a quote.</p></div>
+		<div class="two" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px">
+			<article class="process-card"><h3>How much does garage epoxy flooring cost?</h3><p>What is included in our January garage offer, and which costs depend on the condition of your concrete.</p><a href="garage-epoxy-cost-guide.html" style="text-decoration:underline">Read the cost guide</a></article>
+			<article class="process-card"><h3>Why diamond grinding matters</h3><p>Learn why professional concrete preparation is important to the coating system.</p><a href="why-diamond-grinding-matters.html" style="text-decoration:underline">Read the preparation guide</a></article>
+		</div>
+	</section>
+
 	<section class="quote" id="orcamento" aria-labelledby="quote-title">
 		<div class="container quote-layout">
 			<div class="quote-intro">
 				<span class="eyebrow">Let’s talk</span>
 				<h2 id="quote-title">Your next space starts here.</h2>
-				<p>Tell us a little about your project. We’ll come back to you with an initial estimate and the next steps.</p>
+				<p>Tell us your suburb, approximate measurements and the condition of your concrete. We’ll come back to you with an initial estimate and the next steps.</p><p>Have photos? <a href="https://wa.me/61435992512" style="text-decoration:underline">Send them to us on WhatsApp.</a></p>
 			</div>
 			<form id="quote-form" action="https://formsubmit.co/pureepoxy.au@gmail.com" method="POST">
 				<input type="hidden" name="_subject" value="New PURE Epoxy Quote Request">
@@ -1062,12 +1084,20 @@
 					<input id="email" name="email" type="email" autocomplete="email" required>
 				</div>
 				<div class="field">
-					<label for="phone">WhatsApp</label>
+					<label for="phone">Phone or WhatsApp</label>
 					<input id="phone" name="phone" type="tel" autocomplete="tel" required>
 				</div>
 				<div class="field">
-					<label for="area">Approximate area</label>
-					<input id="area" name="area" type="text" placeholder="E.g. 80 m²">
+					<label for="area">Approximate dimensions or area</label>
+					<input id="area" name="area" type="text" placeholder="E.g. 6 × 6 m or 36 m²">
+				</div>
+				<div class="field">
+					<label for="suburb">Suburb</label>
+					<input id="suburb" name="suburb" type="text" autocomplete="address-level2" placeholder="E.g. Morayfield" required>
+				</div>
+				<div class="field">
+					<label for="condition">Existing floor condition</label>
+					<input id="condition" name="condition" type="text" placeholder="Bare concrete, paint, old epoxy...">
 				</div>
 				<div class="field full">
 					<label for="message">Tell us about the project</label>
@@ -1101,6 +1131,8 @@
 				<span class="footer-title">Explore</span>
 				<div class="footer-links">
 					<a href="service-areas.html">Service areas</a>
+					<a href="garage-epoxy-flooring.html">Garage epoxy flooring</a>
+					<a href="#flooring-guides">Flooring guides</a>
 					<a href="#inicio">Home</a>
 					<a href="#transformacao">Before & After</a>
 					<a href="#processo">Process</a>
@@ -1193,7 +1225,8 @@
 
 	// Header refinado, abertura automática e animações discretas
 	window.addEventListener('scroll', () => fixedHeader.classList.toggle('is-scrolled', window.scrollY > 24), { passive: true });
-	window.setTimeout(hideIntro, 7000);
+	if (window.location.hash) hideIntro();
+	else window.setTimeout(hideIntro, 7000);
 	document.getElementById('current-year').textContent = new Date().getFullYear();
 
 	document.querySelectorAll('main > section, .intro, .process-card, .gallery-grid figure').forEach((element) => element.classList.add('reveal'));
@@ -1352,7 +1385,7 @@
 			simOverlay.classList.add('is-active');
 		}
 
-		if (messageInput) {
+		if (messageInput && (document.activeElement?.closest(".simulator-controls"))) {
 			messageInput.value = `Hi! I used the Virtual Showroom on your website. I'm highly interested in getting a custom quote for my project based on the design concept: "${categoryLabel} - ${selectedLabel}".`;
 		}
 	};
