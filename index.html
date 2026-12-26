@@ -191,7 +191,7 @@
 			transform: scale(1.08);
 			box-shadow: 0 12px 28px rgba(0,0,0,.34), 0 0 20px rgba(229,179,58,.28);
 		}
-		nav { display: flex; align-items: center; gap: 32px; font-size: 11px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+		nav { display: flex; align-items: center; gap: 20px; font-size: 11px; font-weight: 700; letter-spacing: .10em; text-transform: uppercase; }
 		nav a { opacity: .75; transition: all .2s ease; }
 		nav a:hover { opacity: 1; color: var(--orange); }
 		.nav-cta { 
@@ -811,11 +811,57 @@
 			.lightbox { padding: 18px; }
 		}
 	</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://pureepoxyau.github.io/pure-epoxy/#business",
+      "name": "Pure Epoxy",
+      "url": "https://pureepoxyau.github.io/pure-epoxy/",
+      "telephone": "+61435992512",
+      "email": "pureepoxy.au@gmail.com",
+      "logo": "https://pureepoxyau.github.io/pure-epoxy/images/pure-epoxy-logo-gold.png",
+      "description": "Family-operated epoxy flooring business serving Moreton Bay, Brisbane North and the Sunshine Coast, Queensland.",
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Moreton Bay, Queensland, Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Brisbane North, Queensland, Australia"
+        },
+        {
+          "@type": "Place",
+          "name": "Sunshine Coast, Queensland, Australia"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/pure_epoxy/",
+        "https://www.facebook.com/pureepoxysouthcoast",
+        "https://www.google.com/maps/search/?api=1&query=Pure+Epoxy+Queensland&query_place_id=ChIJlUdyjpUO-C4ROXnOAyh5SnU"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pureepoxyau.github.io/pure-epoxy/#website",
+      "url": "https://pureepoxyau.github.io/pure-epoxy/",
+      "name": "Pure Epoxy",
+      "publisher": {
+        "@id": "https://pureepoxyau.github.io/pure-epoxy/#business"
+      },
+      "inLanguage": "en-AU"
+    }
+  ]
+}
+</script>
 </head>
-<body class="intro-open">
+<body>
 
 <!-- Tela de Introdução -->
-<div class="intro-splash" id="intro-splash" tabindex="0">
+<div class="intro-splash is-hidden" id="intro-splash" tabindex="-1" aria-hidden="true">
 	<div class="intro-mark" aria-label="Pure Epoxy">
 		<div class="intro-emblem">
 			<p class="intro-name"><span class="pure-word">PURE</span><strong>EPOXY</strong></p>
@@ -838,6 +884,7 @@
 			<a href="#processo">Process</a>
 			<a href="#galeria">Projects</a>
 			<a href="#services">Services</a>
+			<a href="service-areas.html">Service areas</a>
 			<a href="#simulador">Virtual Showroom</a>
 			<a href="#orcamento" class="nav-cta">Get a Quote</a>
 		</nav>
@@ -850,6 +897,7 @@
 			<a href="#processo">Process</a>
 			<a href="#galeria">Projects</a>
 			<a href="#services">Services</a>
+			<a href="service-areas.html">Service areas</a>
 			<a href="#simulador">Virtual Showroom</a>
 			<a href="#orcamento" class="nav-cta">Get a Quote</a>
 		</div>
@@ -860,8 +908,8 @@
 	<section class="hero" id="inicio" aria-labelledby="hero-title">
 		<img class="hero-image" src="images/featured-project.jpg" alt="Glossy epoxy floor in a contemporary space">
 		<div class="container hero-content">
-			<span class="hero-subtitle">PURE EPOXY</span>
-			<h1 id="hero-title">Built To Last.<br>Designed To Impress.</h1>
+			<span class="hero-subtitle">PURE EPOXY · BUILT TO LAST. DESIGNED TO IMPRESS.</span>
+			<h1 id="hero-title">Garage &amp; Epoxy Flooring in Moreton Bay</h1>
 			<p class="hero-description">Professional garage, residential and commercial epoxy flooring across Moreton Bay, Brisbane North and the Sunshine Coast. Family-operated in Queensland.</p>
 			<div class="hero-actions">
 				<a class="button" href="#orcamento">Get a free quote <span aria-hidden="true">&nbsp;↗</span></a>
@@ -872,7 +920,7 @@
 		</div>
 	</section>
 	<div class="trust-strip" aria-label="Service area and project types">
-		<div class="container"><span>Brisbane</span><i class="trust-dot"></i><span>Gold Coast</span><i class="trust-dot"></i><span>Sunshine Coast</span><i class="trust-dot"></i><span>Residential · Commercial · Garages</span></div>
+		<div class="container"><span>Moreton Bay</span><i class="trust-dot"></i><span>Brisbane North</span><i class="trust-dot"></i><span>Sunshine Coast</span><i class="trust-dot"></i><span>Residential · Commercial · Garages</span></div>
 	</div>
 
 	<section class="container intro" aria-labelledby="garage-offer-title" style="padding-top:55px;padding-bottom:18px;gap:32px">
@@ -1175,7 +1223,7 @@
 				<span class="footer-title">Contact</span>
 				<a class="contact-link" href="tel:+61435992512">+61 435 992 512</a>
 				<a class="contact-link" href="mailto:pureepoxy.au@gmail.com">pureepoxy.au@gmail.com</a>
-				<p>Brisbane · Gold Coast · Sunshine Coast</p>
+				<p>Moreton Bay · Brisbane North · Sunshine Coast</p><p>Other locations, including Gold Coast, subject to project assessment.</p><p>ABN 39 895 374 956</p>
 				<p>Residential · Commercial · Garages</p>
 				<div class="footer-social">
 					<a class="instagram" href="https://www.instagram.com/pure_epoxy/reels/" target="_blank" rel="noopener" aria-label="Follow Pure Epoxy on Instagram">
@@ -1255,8 +1303,7 @@
 
 	// Header refinado, abertura automática e animações discretas
 	window.addEventListener('scroll', () => fixedHeader.classList.toggle('is-scrolled', window.scrollY > 24), { passive: true });
-	if (window.location.hash) hideIntro();
-	else window.setTimeout(hideIntro, 7000);
+	hideIntro();
 	document.getElementById('current-year').textContent = new Date().getFullYear();
 
 	document.querySelectorAll('main > section, .intro, .process-card, .gallery-grid figure').forEach((element) => element.classList.add('reveal'));
